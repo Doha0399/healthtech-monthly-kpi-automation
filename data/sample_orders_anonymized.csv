@@ -1,0 +1,17 @@
+order_id,order_created_at,delivered_at,customer_id,pharmacy_id,order_type,payment_type,order_status,cancellation_reason,gross_order_value,discount_amount,sla_target_minutes,has_unmapped_sku
+ORD-1001,2026-01-03 10:00:00,2026-01-03 10:42:00,CUST-101,PH-001,chronic,insurance,delivered,,850.00,85.00,60,false
+ORD-1002,2026-01-05 14:15:00,2026-01-05 15:20:00,CUST-102,PH-002,chronic,card,delivered,,620.00,30.00,90,false
+ORD-1003,2026-01-08 09:30:00,,CUST-103,PH-003,acute,cash,cancelled,out_of_stock,240.00,0.00,60,false
+ORD-1004,2026-01-12 18:10:00,2026-01-12 19:28:00,CUST-104,PH-003,chronic,insurance,delivered,,910.00,91.00,60,false
+ORD-1005,2026-01-19 11:00:00,2026-01-19 11:51:00,CUST-103,PH-001,acute,card,delivered,,310.00,15.00,60,false
+ORD-1006,2026-01-24 20:05:00,,CUST-105,PH-004,acute,insurance,cancelled,insurance_rejected,480.00,48.00,60,false
+ORD-1007,2026-02-02 10:10:00,2026-02-02 10:55:00,CUST-101,PH-001,chronic,insurance,delivered,,850.00,85.00,60,false
+ORD-1008,2026-02-07 13:20:00,2026-02-07 15:02:00,CUST-106,PH-003,chronic,insurance,delivered,,1120.00,112.00,90,false
+ORD-1009,2026-02-11 16:40:00,,CUST-105,PH-004,otc,cash,cancelled,out_of_stock,195.00,0.00,60,false
+ORD-1010,2026-02-15 09:15:00,2026-02-15 10:05:00,CUST-103,PH-002,acute,card,delivered,,275.00,0.00,60,false
+ORD-1011,2026-02-20 17:30:00,2026-02-20 18:18:00,CUST-107,PH-001,otc,cash,delivered,,160.00,10.00,60,true
+ORD-1012,2026-03-01 10:00:00,2026-03-01 10:49:00,CUST-101,PH-001,chronic,insurance,delivered,,880.00,88.00,60,false
+ORD-1013,2026-03-06 12:00:00,2026-03-06 13:15:00,CUST-106,PH-004,chronic,insurance,delivered,,1050.00,105.00,60,true
+ORD-1014,2026-03-11 15:30:00,,CUST-108,PH-003,acute,cash,cancelled,delivery_delay,330.00,0.00,60,false
+ORD-1015,2026-03-18 19:00:00,2026-03-18 19:44:00,CUST-104,PH-001,chronic,insurance,delivered,,910.00,91.00,60,false
+ORD-1016,2026-03-25 11:20:00,2026-03-25 12:05:00,CUST-102,PH-002,chronic,card,delivered,,640.00,32.00,60,false
