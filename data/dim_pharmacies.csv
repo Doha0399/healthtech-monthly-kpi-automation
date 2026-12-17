@@ -1,0 +1,5 @@
+pharmacy_id,region,pharmacy_tier,is_24h_partner
+PH-001,Central,Tier 1,true
+PH-002,North,Tier 1,false
+PH-003,South,Tier 2,false
+PH-004,East,Tier 2,true
