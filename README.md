@@ -71,7 +71,16 @@ Full formulas and edge-case rules are documented in [`docs/kpi_dictionary.md`](d
 2. **Page 2 — Operations & SLA Root Cause:** Regional heatmap, Pharmacy Tier SLA breach table, P50 vs. P90 delivery time comparison, and Unmapped SKU trend monitor.
 3. **Page 3 — Retention & Chronic Care:** Cohort retention heatmap (`M0–M6+`), acquisition channel quality comparison, and Chronic vs. Acute repeat behavior.
 
-*(Visual previews from the synthetic dataset will be added in `assets/` as dashboard builds are published.)*
+### Dashboard Previews
+
+#### Page 1 — Executive Pulse
+![Executive Pulse Dashboard](assets/01_executive_pulse.png)
+
+#### Page 2 — Operations & SLA Root Cause
+![Operations and SLA Dashboard](assets/02_operations_sla.png)
+
+#### Page 3 — Retention & Chronic Care
+![Retention and Chronic Care Dashboard](assets/03_retention_chronic.png)
 
 ---
 
